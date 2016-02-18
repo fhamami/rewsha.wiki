@@ -1,0 +1,13 @@
+# rewsha
+Very Simple Django Blog
+
+# TECHNOLOGY STACK
+* Django==1.9.1
+* startbootstrap <a href="http://startbootstrap.com/template-overviews/clean-blog/">Clean Blog</a>
+
+# To Do List
+* Social Share
+* facebook comments
+
+# Screenshot
+![](http://i.imgur.com/TdCCIgO.jpg)
